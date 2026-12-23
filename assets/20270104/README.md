@@ -1,6 +1,6 @@
-## December 28, 2026 Python on Microcontrollers Newsletter Assets
+## January 4, 2027 Python on Microcontrollers Newsletter Assets
 
-Please preface all asset filenames for this issue with 20261228, re. 20261228neopixel.jpg
+Please preface all asset filenames for this issue with 20270104, re. 20270104neopixel.jpg
 
 Please consider using JPG files for size. Use a .jpg file extension, not .JPG or .jfif, please.
 .png files are acceptable too. Please, not .PNG or .svg files.
